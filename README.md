@@ -255,6 +255,7 @@ You can't improve a RAG system you can't measure. Track faithfulness, context re
 | **RAGChecker** | Fine-grained diagnostic metrics for RAG (Amazon Science) | [GitHub](https://github.com/amazon-science/RAGChecker) |
 
 ---
+| **Document grounding for AI assistants** | Replayable policy-answer cases separate correct citations from supported claims | [GitHub](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding) |
 
 ## 🧪 Datasets & Benchmarks
 
