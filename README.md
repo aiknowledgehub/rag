@@ -147,6 +147,7 @@ Ready-to-run applications — point them at your documents and chat.
 | **Khoj** | Self-hostable AI second brain across your notes & docs | [GitHub](https://github.com/khoj-ai/khoj) |
 | **Flowise** | Drag-and-drop builder for LLM & RAG flows | [GitHub](https://github.com/FlowiseAI/Flowise) |
 | **Langflow** | Low-code visual builder for RAG and agent workflows | [GitHub](https://github.com/langflow-ai/langflow) |
+| **Advanced Hybrid RAG** | Document question answering app combining BM25 and vector retrieval with reranking, page cited answers, Streamlit and FastAPI interfaces, and evaluation tooling. | [GitHub](https://github.com/ShashankS1011/advanced-hybrid-rag) |
 
 ---
 
